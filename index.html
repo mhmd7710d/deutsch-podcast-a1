@@ -210,6 +210,8 @@ h3.sec span{font-weight:600;color:var(--muted);font-size:13.5px}
       + 'الصوت والحقوق لـ Sandra و Virpi — <a href="https://deutsch-podcast.com/" target="_blank" rel="noopener">deutsch-podcast.com</a>.</div>';
     app.innerHTML = html;
     window.scrollTo(0,0);
+    var au = app.querySelector('audio');
+    if (au) { try { au.load(); } catch (e) {} }
 
     var arBtn = document.getElementById('t-ar'), gBtn = document.getElementById('t-g');
     function setAr(on){ body.classList.toggle('show-ar', on); arBtn.setAttribute('aria-pressed', on?'true':'false'); arBtn.textContent = on?'اخفي الترجمة':'أظهر الترجمة العربية'; }
