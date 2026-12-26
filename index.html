@@ -120,7 +120,7 @@ h3.sec span{font-weight:600;color:var(--muted);font-size:13.5px}
     nouns.forEach(function(n){
       var cls = n.g==='m'?'m':(n.g==='f'?'f':'n');
       var stem = n.stem.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-      var re = new RegExp('\\b(der|die|das|den|dem)\\s+(' + stem + '[a-zäöüß]*)', 'g');
+      var re = new RegExp('\\b(der|die|das|den|dem|ein|eine|einen|einem|einer|eines)\\s+(' + stem + '[a-zäöüß]*)', 'g');
       out = out.replace(re, function(m,art,noun){ return '<span class="'+cls+'">'+art+' '+noun+'</span>'; });
     });
     return out;
@@ -151,7 +151,7 @@ h3.sec span{font-weight:600;color:var(--muted);font-size:13.5px}
         + '<div class="num">Folge #'+e.n+'</div>'
         + '<h2>'+esc(e.title_ar)+'</h2>'
         + '<p class="ar" dir="ltr" style="text-align:right;font-size:13.5px;color:#5d6b7e">'+esc(e.title_de)+'</p>'
-        + '<div class="meta"><span class="chip">'+e.level+'</span><span class="chip gray">'+e.dur+'</span>'
+        + '<div class="meta"><span class="chip">'+e.level+'</span><span class="chip gray" style="direction:ltr">'+e.dur+'</span>'
         + '<span class="chip amber">'+e.vocab.length+' كلمة</span>'
         + (isDone?'<span class="done">✓ خلصتها</span>':'')+'</div></a>';
     });
@@ -169,7 +169,7 @@ h3.sec span{font-weight:600;color:var(--muted);font-size:13.5px}
       + '<div class="ep-head"><div class="num chip amber">Folge #'+e.n+' · '+e.level+'</div>'
       + '<h1>'+esc(e.title_ar)+'</h1>'
       + '<div class="de">'+esc(e.title_de)+'</div>'
-      + '<div class="meta" style="margin-top:10px"><span class="chip gray">'+e.dur+'</span>'
+      + '<div class="meta" style="margin-top:10px"><span class="chip gray" style="direction:ltr">'+e.dur+'</span>'
       + '<a class="chip" href="'+e.page+'" target="_blank" rel="noopener">الحلقة الأصلية ↗</a></div></div>'
       + '<p class="sub" style="margin-bottom:0">'+esc(e.intro_ar)+'</p>'
       + '<div class="player"><audio controls preload="metadata" src="'+e.audio+'"></audio>'
