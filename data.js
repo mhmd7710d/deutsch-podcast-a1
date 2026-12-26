@@ -163,7 +163,7 @@ window.DP_DATA = { episodes: [
     {g:"f", stem:"Bitte"}, {g:"f", stem:"Prüfung"}, {g:"m", stem:"Kaffee"}, {g:"f", stem:"Kaffeemaschine"},
     {g:"n", stem:"Auto"}, {g:"n", stem:"Fahrrad"}, {g:"m", stem:"Mann"}, {g:"m", stem:"Stift"},
     {g:"m", stem:"Supermarkt"}, {g:"n", stem:"Kilo"}, {g:"f", stem:"Tomate"}, {g:"m", stem:"Gegenstand"},
-    {g:"m", stem:"Kaffeebecher"}, {g:"n", stem:"Buch"}, {g:"m", stem:"Beispiel"}
+    {g:"m", stem:"Kaffeebecher"}, {g:"n", stem:"Buch"}, {g:"n", stem:"Beispiel"}
   ],
   vocab: [
     {g:"f", w:"die Bitte", pl:"die Bitten", ar:"الطلب (رجاء)", ex:"Eine Bitte bedeutet: Du machst etwas für mich.", exar:"الطلب معناه: إنت تعمل حاجة عشاني."},
@@ -173,7 +173,7 @@ window.DP_DATA = { episodes: [
     {g:"", w:"leider", pl:"", ar:"للأسف", ex:"Leider nicht, weil ich keine Zeit habe.", exar:"للأسف لأ، عشان معنديش وقت."},
     {g:"f", w:"die Kaffeemaschine", pl:"die Kaffeemaschinen", ar:"ماكينة القهوة", ex:"Ich weiß nicht, wie die Kaffeemaschine funktioniert.", exar:"مش عارفة الماكينة بتشتغل إزاي."},
     {g:"m", w:"der Stift", pl:"die Stifte", ar:"القلم", ex:"Kannst du mir bitte deinen Stift geben?", exar:"ممكن تديني قلمك لو سمحت؟"},
-    {g:"n", w:"der Gegenstand", pl:"die Gegenstände", ar:"الشيء / الغرض", ex:"Nehmt einen Gegenstand und formuliert eine Bitte.", exar:"خدوا حاجة واعملوا طلب."},
+    {g:"m", w:"der Gegenstand", pl:"die Gegenstände", ar:"الشيء / الغرض", ex:"Nehmt einen Gegenstand und formuliert eine Bitte.", exar:"خدوا حاجة واعملوا طلب."},
     {g:"", w:"ausleihen", pl:"", ar:"يسلّف / يستعير", ex:"Könntest du mir bitte dein Auto ausleihen?", exar:"ممكن تسلفني عربيتك؟"},
     {g:"", w:"mitbringen", pl:"", ar:"يجيب معاه (لحد)", ex:"Würdest du mir bitte Tomaten mitbringen?", exar:"ممكن تجيبلي طماطم؟"},
     {g:"", w:"aufschreiben", pl:"", ar:"يكتب (على ورقة)", ex:"Ich möchte etwas aufschreiben.", exar:"عايزة أكتب حاجة."},
